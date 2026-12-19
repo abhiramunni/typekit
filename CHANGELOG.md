@@ -16,3 +16,4 @@ First release.
 - QA: 93 jsdom assertions passing, zero uncaught JS errors.
 
 Mobile note: the layout is checked at small widths so the typing sheet stays readable on phones.
+Keyboard note: a physical keyboard gives the most honest WPM; the timer starts on your first keystroke.
