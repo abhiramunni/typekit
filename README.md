@@ -73,3 +73,5 @@ The suite covers intro skip, mode/category switching, correct/wrong/backspace ty
 MIT — see `LICENSE`. Built by Abhiram Unni.
 
 Accessibility note: TypeKit keeps focus visible and works with keyboard navigation throughout the typing flow.
+
+Privacy note: no account or analytics — your typing history stays in your own browser.
