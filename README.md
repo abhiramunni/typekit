@@ -75,3 +75,5 @@ MIT — see `LICENSE`. Built by Abhiram Unni.
 Accessibility note: TypeKit keeps focus visible and works with keyboard navigation throughout the typing flow.
 
 Privacy note: no account or analytics — your typing history stays in your own browser.
+
+localStorage note: clearing site data resets your ledger, weak keys and lesson progress.
