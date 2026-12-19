@@ -20,3 +20,4 @@ localStorage key: typekit_v1 (history, keyErrors, lessonsDone, goal, seenIntro, 
 No backend. No signup. No tracking.
 Performance note: images are WebP and the app is a single self-contained HTML file.
 Browser support note: works in any modern browser with JavaScript and localStorage enabled.
+Pages note: GitHub Pages serves main /(root) with .nojekyll, so files are published as-is.
