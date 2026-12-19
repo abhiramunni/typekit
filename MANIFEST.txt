@@ -1,0 +1,20 @@
+TypeKit — file manifest
+Generated: 2026-12-19
+Live URL (after publish): https://abhiramunni.github.io/typekit/
+
+index.html            52061 bytes  — the whole app (single self-contained file)
+typekit-hero.webp     101634 bytes  — hero photo, Ken Burns drift
+typekit-flatlay.webp  161688 bytes  — flat-lay photo band
+favicon.svg           425 bytes  — keycap favicon
+404.html              996 bytes  — not-found page
+robots.txt            83 bytes  — crawler rules
+sitemap.xml           247 bytes  — sitemap
+README.md             4536 bytes  — documentation
+CHANGELOG.md          1198 bytes  — version history
+qa-test.js            9837 bytes  — jsdom QA suite (93 assertions)
+LICENSE               1069 bytes  — MIT, Abhiram Unni
+MANIFEST.txt          this file
+.nojekyll             0 bytes  — serve files as-is on GitHub Pages
+
+localStorage key: typekit_v1 (history, keyErrors, lessonsDone, goal, seenIntro, coachDone)
+No backend. No signup. No tracking.
