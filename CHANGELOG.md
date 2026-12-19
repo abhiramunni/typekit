@@ -18,3 +18,4 @@ First release.
 Mobile note: the layout is checked at small widths so the typing sheet stays readable on phones.
 Keyboard note: a physical keyboard gives the most honest WPM; the timer starts on your first keystroke.
 QA note: run qa-test.js against index.html before publishing changes.
+Published: TypeKit 1.0.0 is live on GitHub Pages — type faster, one honest minute at a time.
