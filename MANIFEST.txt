@@ -19,3 +19,4 @@ MANIFEST.txt          this file
 localStorage key: typekit_v1 (history, keyErrors, lessonsDone, goal, seenIntro, coachDone)
 No backend. No signup. No tracking.
 Performance note: images are WebP and the app is a single self-contained HTML file.
+Browser support note: works in any modern browser with JavaScript and localStorage enabled.
