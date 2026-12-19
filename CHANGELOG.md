@@ -14,3 +14,5 @@ First release.
 - Cinematic intro (tap to skip, quick on return), 3-step first-visit coach, Ken Burns photography, warm editorial ivory/espresso/bronze design.
 - Everything stored locally under localStorage key `typekit_v1`; no backend, no signup.
 - QA: 93 jsdom assertions passing, zero uncaught JS errors.
+
+Mobile note: the layout is checked at small widths so the typing sheet stays readable on phones.
